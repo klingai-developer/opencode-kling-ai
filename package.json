@@ -1,0 +1,30 @@
+{
+  "name": "opencode-kling-ai",
+  "version": "1.6.2",
+  "description": "Official Kling AI plugin for OpenCode \u2014 registers Kling AI's remote OAuth 2.1 MCP server and multimodal image, video, and audio Agent Skills.",
+  "type": "module",
+  "main": "./index.ts",
+  "files": [
+    "index.ts",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "kling",
+    "kling-ai",
+    "mcp",
+    "image-generation",
+    "video-generation",
+    "audio-generation"
+  ],
+  "author": "KLING AI Pte Ltd <chenweibiao@kling.ai>",
+  "license": "MIT",
+  "homepage": "https://kling.ai/app/mcp/guide",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/klingai-developer/opencode-kling-ai.git"
+  }
+}
