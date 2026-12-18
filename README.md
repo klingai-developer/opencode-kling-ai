@@ -32,3 +32,8 @@ opencode mcp auth kling-ai
 ```
 
 Official MCP Guide: https://kling.ai/app/mcp/guide
+
+## Highlights — Kling 4.5 Preview & Full Multimodal Suite
+
+- **Kling 4.5 Preview (`kling-video-v4_5_preview`)** *(via live `who_am_i` discovery)*: Single-shot **3–45s** video generation, complex prompt adherence up to **16,000 tokens**, first / first+last frame support, and **480p draft → 1080p** upgrade (`draft_to_final_video`).
+- **Multimodal Tools**: Text-to-Image, Image-to-Image, Text/Image-to-Video, Omni-Ref (`omni_ref_video`), Motion Control (`motion_control`), reusable Elements (`element_*`), Audio 1.0, and account credit checks (`query_membership_and_credits`).
